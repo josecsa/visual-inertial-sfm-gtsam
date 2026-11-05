@@ -1,0 +1,74 @@
+[
+  {
+    "frames": 300,
+    "seconds": 59.800000000000004,
+    "imu_only": {
+      "final_drift_m": 647.9676688736782,
+      "ate_rmse": 248.68471163494488
+    },
+    "vision_only": {
+      "ate_rmse_sim3": 0.045383265739628524,
+      "rot_rmse_deg": 0.04821669333864665,
+      "seconds": 54.31758642196655
+    },
+    "vision_imu": {
+      "ate_rmse_se3": 0.008321667484903967,
+      "scale_error_pct": -0.3627253950171827,
+      "init_scale_error_pct": -12.510954466393986,
+      "rot_rmse_deg": 0.004703579638672592,
+      "gravity_error_deg": 0.007002071418751691,
+      "velocity_rmse": 0.00163833561878924,
+      "gyro_bias_error": 7.903849724934823e-06,
+      "accel_bias_error": 0.0018261265540193605,
+      "seconds": 16.309948921203613
+    }
+  },
+  {
+    "frames": 300,
+    "seconds": 59.800000000000004,
+    "imu_only": {
+      "final_drift_m": 641.6611817369235,
+      "ate_rmse": 246.1336222379226
+    },
+    "vision_only": {
+      "ate_rmse_sim3": 0.04288050417454593,
+      "rot_rmse_deg": 0.04565495320368159,
+      "seconds": 39.0369553565979
+    },
+    "vision_imu": {
+      "ate_rmse_se3": 0.003800977703615942,
+      "scale_error_pct": 0.16385341522160424,
+      "init_scale_error_pct": -12.772263375489912,
+      "rot_rmse_deg": 0.004819024977072469,
+      "gravity_error_deg": 0.005280898305919867,
+      "velocity_rmse": 0.0012900067380713996,
+      "gyro_bias_error": 1.9762254417076844e-05,
+      "accel_bias_error": 0.001162042287159596,
+      "seconds": 14.384238958358765
+    }
+  },
+  {
+    "frames": 300,
+    "seconds": 59.800000000000004,
+    "imu_only": {
+      "final_drift_m": 631.5837705113007,
+      "ate_rmse": 242.2874521417145
+    },
+    "vision_only": {
+      "ate_rmse_sim3": 0.045716316847692895,
+      "rot_rmse_deg": 0.04704475063807411,
+      "seconds": 40.64372777938843
+    },
+    "vision_imu": {
+      "ate_rmse_se3": 0.007949417834093782,
+      "scale_error_pct": 0.35002000749493334,
+      "init_scale_error_pct": -12.462428364365131,
+      "rot_rmse_deg": 0.004623763444557431,
+      "gravity_error_deg": 0.013454265711304807,
+      "velocity_rmse": 0.0014264573959156905,
+      "gyro_bias_error": 2.7615590745293905e-05,
+      "accel_bias_error": 0.0020483181997086536,
+      "seconds": 14.644079208374023
+    }
+  }
+]
