@@ -17,5 +17,6 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: ruff check . && ruff format --check .
       - run: pytest -q
-      # smoke run of the full pipeline on a 30 s survey
-      - run: visfm benchmark --seeds 0 --duration 30 --out smoke
+      # smoke run of the full pipeline on the benchmark's 60 s survey: on 30 s the gentle survey has too
+      # little acceleration for the visual-inertial initialisation to see the scale (it came out negative)
+      - run: visfm benchmark --seeds 0 --duration 60 --out smoke
